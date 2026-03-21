@@ -76,14 +76,21 @@
   </div>
   <div class="intro-content">
     <h2>👋 你好，我是李远皓</h2>
-    <p>香港中文大学（深圳）数据科学硕士 | 研究方向：LLM 应用与强化学习</p>
+    <p>📍 深圳 | 🎓 香港中文大学（深圳）数据科学硕士 | 🏛️ 中共党员</p>
+    <p class="intro-gpa">GPA 3.44/4.0 | 预计一级荣誉学位 | 本科专业第一（桂林电子科技大学）</p>
     <div class="intro-tags">
-      <span class="tag">🤖 AI / LLM</span>
-      <span class="tag">📊 数据科学</span>
+      <span class="tag">🤖 LLM / Agent</span>
       <span class="tag">🎮 强化学习</span>
+      <span class="tag">📊 数据科学</span>
+      <span class="tag">🐍 Python</span>
+    </div>
+    <div class="intro-awards">
+      <span class="award">🏆 AI2-THOR 2025 二等奖</span>
+      <span class="award">🏆 华为软件精英挑战赛 2024 区域二等奖</span>
+      <span class="award">🏆 中国高校计算机大赛 2023 国家二等奖</span>
     </div>
     <div class="intro-links">
-      <a href="mailto:3142323595@qq.com" class="intro-link">📧 邮箱</a>
+      <a href="mailto:3142323595@qq.com" class="intro-link">📧 3142323595@qq.com</a>
       <a href="/archives" class="intro-link">📝 博客</a>
       <a href="/about" class="intro-link">👤 关于</a>
     </div>
@@ -93,7 +100,7 @@
 <style>
 .intro-wrapper {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 24px;
   padding: 32px;
   margin: 0 0 32px 0;
@@ -111,25 +118,43 @@
   background: rgba(255,255,255,0.2);
   border-radius: 50%;
 }
+.intro-content {
+  flex: 1;
+}
 .intro-content h2 {
   margin: 0 0 8px 0;
   font-size: 24px;
 }
 .intro-content p {
-  margin: 0 0 16px 0;
+  margin: 0 0 8px 0;
   opacity: 0.9;
   font-size: 14px;
 }
+.intro-gpa {
+  font-size: 12px !important;
+  opacity: 0.8 !important;
+}
 .intro-tags {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 .intro-tags .tag {
   padding: 4px 12px;
   background: rgba(255,255,255,0.2);
   border-radius: 20px;
   font-size: 12px;
+}
+.intro-awards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.intro-awards .award {
+  font-size: 11px;
+  opacity: 0.85;
 }
 .intro-links {
   display: flex;
